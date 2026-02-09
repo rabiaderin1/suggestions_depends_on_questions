@@ -1,0 +1,64 @@
+$Klasik Edebiyat (10)
+
+#Suç ve Ceza - Dostoyevski
+#Sefiller - Victor Hugo
+#Anna Karenina - Tolstoy
+#Beyaz Diş - Jack London
+#Simyacı - Paulo Coelho
+#Satranç - Stefan Zweig
+#Kürk Mantolu Madonna - Sabahattin Ali
+#Vadideki Zambak - Balzac
+#Monte Kristo Kontu - Dumas
+#Bülbülü Öldürmek - Harper Lee
+
+$Fantastik/Bilim Kurgu (10)
+
+#Yüzüklerin Efendisi - Tolkien
+#Harry Potter Serisi - J.K. Rowling
+#Dune - Frank Herbert
+#1984 - George Orwell
+#Cesur Yeni Dünya - Aldous Huxley
+#Narnia Günlükleri - C.S. Lewis
+#Foundation - Isaac Asimov
+#Ender's Game - Orson Scott Card
+#Hitchhiker's Guide to the Galaxy - Douglas Adams
+#Neuromancer - William Gibson
+
+$Şiir (10)
+
+#Karacaoğlan - Şiirler
+#Nazım Hikmet - Memleketimden İnsan Manzaraları
+#Orhan Veli - Bütün Şiirleri
+#Cemal Süreya - Sevda Sözleri
+#Attila İlhan - Ben Sana Mecburum
+#Rumi - Mesnevi
+#Necip Fazıl - Çile
+#Can Yücel - Rengâhenk
+#Edip Cansever - Yerçekimli Karanfil
+#Turgut Uyar - Büyü
+
+$Kişisel Gelişim/Motivasyon (10)
+
+#Atomik Alışkanlıklar - James Clear
+#Düşünme Sanatı - Rolf Dobelli
+#İnsan Arayışı - Viktor Frankl
+#Mindset - Carol Dweck
+#Grit - Angela Duckworth
+#Derin İş - Cal Newport
+#Beden Dili - Allan Pease
+#Flow - Mihaly Csikszentmihalyi
+#Duygusal Zeka - Daniel Goleman
+#Thinking, Fast and Slow - Daniel Kahneman
+
+$Tarih/Biyografi (10)
+
+#Sapiens - Yuval Noah Harari
+#Nutuk - Mustafa Kemal Atatürk
+#Beyaz Saray Yılları - Henry Kissinger
+#Steve Jobs - Walter Isaacson
+#Becoming - Michelle Obama
+#Sultanın Ordusu - Halil İnalcık
+#Bir Ömür Nasıl Yaşanır? - İlber Ortaylı
+#Long Walk to Freedom - Nelson Mandela
+#Einstein: Hayatı ve Evreni - Walter Isaacson
+#Genghis Khan - Jack Weatherford
